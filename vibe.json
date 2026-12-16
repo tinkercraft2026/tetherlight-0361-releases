@@ -1,0 +1,32 @@
+{
+  "name": "Tetherlight",
+  "slug": "tetherlight-0361",
+  "appType": "native_apk",
+  "platforms": [
+    "android",
+    "ios_pwa"
+  ],
+  "version": "1.0.0",
+  "versionCode": 1,
+  "category": "family",
+  "price": "Free",
+  "description": "Tetherlight is a one-thumb night-swing game: hold to tether to glowing lanterns, release to fly, and bloom them to keep your light ahead of the rising dark. Full standalone native Android & iOS PWA app.",
+  "distribution": "private_release_gated",
+  "releaseTag": "v1.0.0",
+  "binaryName": "tetherlight-0361.apk",
+  "pricing": "Free",
+  "networkAllow": [],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png",
+    "screenshots/3.png",
+    "screenshots/4.png",
+    "screenshots/5.png"
+  ],
+  "kidSafe": true,
+  "audience": "kid_safe",
+  "capabilities": {
+    "storage": true
+  },
+  "ownerPrivyIdSha256": "3bf850fc81ee6304de2840737f4ed165e2752a9bd4200bc33799b83540ed088c"
+}
